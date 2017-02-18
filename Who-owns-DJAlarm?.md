@@ -1,1 +1,1 @@
-DJAlarm was built by djwolf, built on (enter coding language here)
+DJAlarm was built by djwolf. (https://github.com/djwolf)
