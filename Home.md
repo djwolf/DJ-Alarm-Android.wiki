@@ -12,6 +12,10 @@ Welcome to the DJ-Alarm-Android wiki!
 
 (Insert start date here)
 
+// Is there anyone I can contact for support or information on DJAlarm ??
+
+(Need more info here)
+
 
 
 
