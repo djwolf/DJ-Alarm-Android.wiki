@@ -5,7 +5,7 @@
 
 // How Long Has This Project Been in Development ??
 
-(Insert start date here)
+Development for the entire DJ Alarm project started in early September 2016. The android version started around New Years 2017.
 
 
 
