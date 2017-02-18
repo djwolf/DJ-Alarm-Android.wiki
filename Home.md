@@ -1,21 +1,17 @@
-Welcome to the DJ-Alarm-Android wiki!
-
 // What is DJAlarm??
 
-- DJAlarm is a (enter coding language here) based alarm designed to prevent you from falling back asleep after deactivating your alarm, by using a simple math problem to wake up your brain.
+- DJAlarm is a (enter coding language here) based alarm designed to prevent you from falling back asleep after deactivating your alarm, by using a simple math problem to wake up your brain. Unlike other alarms, DJAlarm excels in keeping a slick format, while taking up as little resources as possible, keeping the application simple and clean.  This project was based off of DjWolf's other original piece of software [DJAlarm Desktop](https://github.com/djwolf/DJ-Alarm-Desktop) . As of right now DJAlarm Android is currently in a **development phase**, meaning that we take no responsibility if things are broken or it doesn't work, we recommend that if using DJAlarm you set other alarms as well, just for insurance.
 
-// Who Designed and Created DJAlarm??
-
-- DJAlarm was built by DjWolf
 
 // How Long Has This Project Been in Development ??
 
 (Insert start date here)
 
+
+
 // Is there anyone I can contact for support or information on DJAlarm ??
 
-(Need more info here)
-
+- Check the "Contact Us" tab on this Wiki
 
 
 
